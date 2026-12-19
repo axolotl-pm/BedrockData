@@ -1504,6 +1504,42 @@
     },
     {
         "ingredient": {
+            "name": "minecraft:ice_ball"
+        },
+        "input": {
+            "name": "minecraft:lingering_potion"
+        },
+        "output": {
+            "meta": 1,
+            "name": "minecraft:lingering_potion"
+        }
+    },
+    {
+        "ingredient": {
+            "name": "minecraft:ice_ball"
+        },
+        "input": {
+            "name": "minecraft:potion"
+        },
+        "output": {
+            "meta": 1,
+            "name": "minecraft:potion"
+        }
+    },
+    {
+        "ingredient": {
+            "name": "minecraft:ice_ball"
+        },
+        "input": {
+            "name": "minecraft:splash_potion"
+        },
+        "output": {
+            "meta": 1,
+            "name": "minecraft:splash_potion"
+        }
+    },
+    {
+        "ingredient": {
             "name": "minecraft:magma_cream"
         },
         "input": {

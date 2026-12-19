@@ -1,11 +1,11 @@
 {
     "version": {
         "major": 1,
-        "minor": 26,
-        "patch": 70,
-        "revision": 3,
+        "minor": 27,
+        "patch": 0,
+        "revision": 22,
         "beta": false,
-        "protocol_version": 2259
+        "protocol_version": 2272
     },
     "packets": {
         "LoginPacket": 1,
@@ -149,7 +149,6 @@
         "PositionTrackingDBClientRequestPacket": 154,
         "DebugInfoPacket": 155,
         "PacketViolationWarningPacket": 156,
-        "MotionPredictionHintsPacket": 157,
         "AnimateEntityPacket": 158,
         "CameraShakePacket": 159,
         "PlayerFogPacket": 160,
@@ -251,6 +250,8 @@
         "PlayerToggleArmorVisibilityRequestPacket": 364,
         "ClientboundMusicPlaybackFailurePacket": 365,
         "VirtualContainerOpenPacket": 366,
-        "VirtualContainerClosePacket": 367
+        "VirtualContainerClosePacket": 367,
+        "ClientboundPackSettingsRemotePackCatalogPacket": 368,
+        "ClientboundShiftCollectionsPacket": 369
     }
 }
